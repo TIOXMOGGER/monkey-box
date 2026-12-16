@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "hub": {
+    "version": "v2.5.1",
+    "downloadUrl": "https://github.com/rolafi666-cell/monkey-box/releases/download/hub-v2.5.1/MonkeyBox.exe",
+    "sha256": "29678e4179b9d535eb5234632f09682bf42ac7f34995821416311722039f2c6e",
+    "releaseNotes": [
+      "Catálogo dinâmico via GitHub Público (sem login ou chave de acesso).",
+      "Download real de projetos (.exe e .zip) com barra de progresso e validação SHA-256.",
+      "Gerenciador local em %LOCALAPPDATA%\\MonkeyTools\\modules com Abrir, Atualizar e Desinstalar.",
+      "Auto-updater nativo via atomic_update_swap.bat para o próprio MonkeyBox.exe."
+    ]
+  },
+  "projects": [
+    {
+      "id": "monkeyx",
+      "name": "MonkeyX Downloader",
+      "version": "v2.4.2",
+      "category": "Multimídia · Vídeo & Áudio",
+      "packageType": "exe",
+      "entryExe": "MonkeyX.exe",
+      "downloadUrl": "https://github.com/rolafi666-cell/monkey-box/releases/download/monkeyx-v2.4.2/MonkeyX.exe",
+      "sha256": "76885c469c79c1416206d4a02f4a051d781dee832ce31aa19d26a4d336d04d21",
+      "sizeMB": 59.62,
+      "description": "Downloader multimídia oficial para YouTube, Spotify, TikTok, Instagram, X e SoundCloud em MP4 4K e MP3 320kbps com cortador FFmpeg.",
+      "highlights": [
+        "yt-dlp + FFmpeg Nativo",
+        "Cortador -c copy Zero-Loss",
+        "Hook Ctrl+C & Bandeja"
+      ],
+      "builtinTool": false
+    },
+    {
+      "id": "roblox_lite",
+      "name": "Roblox.Lite",
+      "version": "v1.9.4",
+      "category": "Otimizador de Jogo",
+      "packageType": "builtin",
+      "entryExe": "RobloxLite.exe",
+      "downloadUrl": "",
+      "sha256": "",
+      "sizeMB": 96.8,
+      "description": "Modificador e otimizador de ambiente de jogo com injeção limpa de ClientAppSettings.json (FastFlags), desbloqueio de FPS e texturas otimizadas.",
+      "highlights": [
+        "FastFlags D3D11 / Vulkan",
+        "FPS Unlocker (360 FPS)",
+        "Texturas Low-Latency"
+      ],
+      "builtinTool": true
+    },
+    {
+      "id": "monkey_convert",
+      "name": "MonkeyConvert",
+      "version": "v2.1.0",
+      "category": "Conversor Local",
+      "packageType": "builtin",
+      "entryExe": "MonkeyConvert.exe",
+      "downloadUrl": "",
+      "sha256": "",
+      "sizeMB": 137.4,
+      "description": "Conversor multimídia rápido local acelerado por hardware (NVENC / QSV) para transcodificação em lote de vídeos e áudios sem nuvem.",
+      "highlights": [
+        "MP4 / MKV / WEBM / MOV",
+        "FLAC / WAV / MP3 320kbps",
+        "Remux Direto Instantâneo"
+      ],
+      "builtinTool": true
+    }
+  ],
+  "signer": "TIOXSAN-MonkeyTools-Ed25519-v1",
+  "signature": "c1OzXpvMwvkSJzc8yVXjqRLYbOzsKEm8ZgbZXkmpGjHwvAOawI9BH/BOazB4aOt6FdJxOWHISjMdizWHQZxYBw=="
+}
