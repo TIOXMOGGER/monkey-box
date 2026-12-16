@@ -1,16 +1,11 @@
-# MonkeyBox — Hub Portátil
+# MonkeyBox
 
-Distribuidor oficial de aplicativos portáteis da suíte **MonkeyTools** para Windows.
-
-- **Sem conta, sem login e sem chave de acesso:** basta abrir o `MonkeyBox.exe`.
-- **Integridade verificada:** o `catalog.json` é assinado criptograficamente (**Ed25519**) e cada executável é validado via **SHA-256** antes de instalar ou atualizar.
+Central de aplicativos para Windows. Baixe, atualize e abra seus programas em um só lugar, sem precisar de conta, login ou chave de acesso.
 
 ## Como usar
 1. Baixe o **`MonkeyBox.exe`** na aba **[Releases](https://github.com/rolafi666-cell/monkey-box/releases/latest)**.
-2. Abra o aplicativo no seu computador (não precisa instalar nada antes).
-3. Escolha o aplicativo no catálogo (como o **MonkeyX Downloader**) e clique em **Baixar** e depois **Abrir**.
+2. Abra o arquivo no seu computador.
+3. Escolha o aplicativo desejado (como o **MonkeyX Downloader**) e clique em **Baixar Projeto** e depois **Iniciar**.
 
-## Catálogo Público
-Este repositório armazena exclusivamente:
-- `catalog.json` — catálogo assinado de versões oficiais (`Ed25519 + SHA-256`).
-- `Releases` — executáveis portáteis oficiais publicados pelo autor.
+## Aplicativos disponíveis
+- **MonkeyX Downloader:** baixe vídeos, músicas e playlists do YouTube, TikTok, Instagram, Spotify, X e SoundCloud em MP4 ou MP3 com cortador de trechos integrado.

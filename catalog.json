@@ -1,53 +1,15 @@
 {
   "schemaVersion": 1,
   "hub": {
-    "version": "v2.5.1",
-    "downloadUrl": "https://github.com/rolafi666-cell/monkey-box/releases/download/hub-v2.5.1/MonkeyBox.exe",
-    "sha256": "29678e4179b9d535eb5234632f09682bf42ac7f34995821416311722039f2c6e",
+    "version": "v2.6.0",
+    "downloadUrl": "https://github.com/rolafi666-cell/monkey-box/releases/download/hub-v2.6.0/MonkeyBox.exe",
+    "sha256": "e2b62a68ce9a033b9d2ea3a6390793c0911a60ca0323339f529cf57081d20073",
     "releaseNotes": [
-      "Catálogo dinâmico via GitHub Público (sem login ou chave de acesso).",
-      "Download real de projetos (.exe e .zip) com barra de progresso e validação SHA-256.",
-      "Gerenciador local em %LOCALAPPDATA%\\MonkeyTools\\modules com Abrir, Atualizar e Desinstalar.",
-      "Auto-updater nativo via atomic_update_swap.bat para o próprio MonkeyBox.exe."
+      "Central para baixar, atualizar e abrir seus aplicativos sem precisar de login ou chave.",
+      "Gerenciamento automático de versões e instalação em segundo plano."
     ]
   },
   "projects": [
-    {
-      "id": "roblox_lite",
-      "name": "Roblox.Lite",
-      "version": "v1.9.4",
-      "category": "Otimizador de Jogo",
-      "packageType": "builtin",
-      "entryExe": "RobloxLite.exe",
-      "downloadUrl": "",
-      "sha256": "",
-      "sizeMB": 96.8,
-      "description": "Modificador e otimizador de ambiente de jogo com injeção limpa de ClientAppSettings.json (FastFlags), desbloqueio de FPS e texturas otimizadas.",
-      "highlights": [
-        "FastFlags D3D11 / Vulkan",
-        "FPS Unlocker (360 FPS)",
-        "Texturas Low-Latency"
-      ],
-      "builtinTool": true
-    },
-    {
-      "id": "monkey_convert",
-      "name": "MonkeyConvert",
-      "version": "v2.1.0",
-      "category": "Conversor Local",
-      "packageType": "builtin",
-      "entryExe": "MonkeyConvert.exe",
-      "downloadUrl": "",
-      "sha256": "",
-      "sizeMB": 137.4,
-      "description": "Conversor multimídia rápido local acelerado por hardware (NVENC / QSV) para transcodificação em lote de vídeos e áudios sem nuvem.",
-      "highlights": [
-        "MP4 / MKV / WEBM / MOV",
-        "FLAC / WAV / MP3 320kbps",
-        "Remux Direto Instantâneo"
-      ],
-      "builtinTool": true
-    },
     {
       "id": "monkeyx",
       "name": "MonkeyX Downloader",
@@ -58,15 +20,15 @@
       "downloadUrl": "https://github.com/rolafi666-cell/monkey-box/releases/download/monkeyx-v2.5.0/MonkeyX_v2.5.0_win64.zip",
       "sha256": "4679aa596c8a79fba59a378833128b1931289e30cd9e525158170f08d8c4c2da",
       "sizeMB": 4.66,
-      "description": "Downloader multimídia nativo em Rust + Tauri v2 para YouTube, Spotify, TikTok, Instagram, X e SoundCloud em MP4 4K e MP3 320kbps com cortador FFmpeg.",
+      "description": "Baixe vídeos, músicas e playlists do YouTube, TikTok, Instagram, Spotify, X e SoundCloud em MP4 ou MP3 com cortador de trechos integrado.",
       "highlights": [
-        "Nativo Rust + Tauri v2",
-        "yt-dlp + FFmpeg Sob Demanda",
-        "Histórico DPAPI + Cortador"
+        "YouTube, TikTok, Instagram & Spotify",
+        "Playlists, MP4 4K e MP3 320kbps",
+        "Cortador de Vídeo e Áudio"
       ],
       "builtinTool": false
     }
   ],
   "signer": "TIOXSAN-MonkeyTools-Ed25519-v1",
-  "signature": "84Y1iEM2TDHILG4O8agQVzMSymf72oiGtuLJ+Q4AsuT+TNEnEp1U6nI8tdvTprJ78hBnFDXmK33705yc4AiMDQ=="
+  "signature": "neV9KQHioeGqFzddLCYa3T46aO51FHH3R+IFjgKMX0Ip9HSv7RLYCD6UEJKUpCoVfLKkQIDe00TRtQ45j60+CQ=="
 }
