@@ -15,11 +15,11 @@
       "name": "MonkeyX Downloader",
       "version": "v2.5.0",
       "category": "Multimídia · Vídeo & Áudio",
-      "packageType": "zip",
+      "packageType": "exe",
       "entryExe": "MonkeyX.exe",
-      "downloadUrl": "https://github.com/rolafi666-cell/monkey-box/releases/download/monkeyx-v2.5.0/MonkeyX_v2.5.0_win64.zip",
-      "sha256": "4679aa596c8a79fba59a378833128b1931289e30cd9e525158170f08d8c4c2da",
-      "sizeMB": 4.66,
+      "downloadUrl": "https://github.com/rolafi666-cell/monkey-box/releases/download/monkeyx-v2.5.0/MonkeyX.exe",
+      "sha256": "8cf8d6bde45a6dba233b7f2acf8a2306e4f57211fc06964cdea69c449c2f4acc",
+      "sizeMB": 5.14,
       "description": "Baixe vídeos, músicas e playlists do YouTube, TikTok, Instagram, Spotify, X e SoundCloud em MP4 ou MP3 com cortador de trechos integrado.",
       "highlights": [
         "YouTube, TikTok, Instagram & Spotify",
@@ -30,5 +30,5 @@
     }
   ],
   "signer": "TIOXSAN-MonkeyTools-Ed25519-v1",
-  "signature": "neV9KQHioeGqFzddLCYa3T46aO51FHH3R+IFjgKMX0Ip9HSv7RLYCD6UEJKUpCoVfLKkQIDe00TRtQ45j60+CQ=="
+  "signature": "lV01XSxRlHxQv1AA0ICTep6nCmUtWrJnG4A2Jph/xXDLfz3OF3Nb+if81TW8DX5zEj/KY9YkG25s0Tcc7WIJAw=="
 }
