@@ -13,24 +13,6 @@
   },
   "projects": [
     {
-      "id": "monkeyx",
-      "name": "MonkeyX Downloader",
-      "version": "v2.4.2",
-      "category": "Multimídia · Vídeo & Áudio",
-      "packageType": "exe",
-      "entryExe": "MonkeyX.exe",
-      "downloadUrl": "https://github.com/rolafi666-cell/monkey-box/releases/download/monkeyx-v2.4.2/MonkeyX.exe",
-      "sha256": "76885c469c79c1416206d4a02f4a051d781dee832ce31aa19d26a4d336d04d21",
-      "sizeMB": 59.62,
-      "description": "Downloader multimídia oficial para YouTube, Spotify, TikTok, Instagram, X e SoundCloud em MP4 4K e MP3 320kbps com cortador FFmpeg.",
-      "highlights": [
-        "yt-dlp + FFmpeg Nativo",
-        "Cortador -c copy Zero-Loss",
-        "Hook Ctrl+C & Bandeja"
-      ],
-      "builtinTool": false
-    },
-    {
       "id": "roblox_lite",
       "name": "Roblox.Lite",
       "version": "v1.9.4",
@@ -65,8 +47,26 @@
         "Remux Direto Instantâneo"
       ],
       "builtinTool": true
+    },
+    {
+      "id": "monkeyx",
+      "name": "MonkeyX Downloader",
+      "version": "v2.5.0",
+      "category": "Multimídia · Vídeo & Áudio",
+      "packageType": "zip",
+      "entryExe": "MonkeyX.exe",
+      "downloadUrl": "https://github.com/rolafi666-cell/monkey-box/releases/download/monkeyx-v2.5.0/MonkeyX_v2.5.0_win64.zip",
+      "sha256": "4679aa596c8a79fba59a378833128b1931289e30cd9e525158170f08d8c4c2da",
+      "sizeMB": 4.66,
+      "description": "Downloader multimídia nativo em Rust + Tauri v2 para YouTube, Spotify, TikTok, Instagram, X e SoundCloud em MP4 4K e MP3 320kbps com cortador FFmpeg.",
+      "highlights": [
+        "Nativo Rust + Tauri v2",
+        "yt-dlp + FFmpeg Sob Demanda",
+        "Histórico DPAPI + Cortador"
+      ],
+      "builtinTool": false
     }
   ],
   "signer": "TIOXSAN-MonkeyTools-Ed25519-v1",
-  "signature": "c1OzXpvMwvkSJzc8yVXjqRLYbOzsKEm8ZgbZXkmpGjHwvAOawI9BH/BOazB4aOt6FdJxOWHISjMdizWHQZxYBw=="
+  "signature": "84Y1iEM2TDHILG4O8agQVzMSymf72oiGtuLJ+Q4AsuT+TNEnEp1U6nI8tdvTprJ78hBnFDXmK33705yc4AiMDQ=="
 }
