@@ -3,7 +3,7 @@
   "hub": {
     "version": "v2.6.0",
     "downloadUrl": "https://github.com/TIOXMOGGER/monkey-box/releases/download/hub-v2.6.0/MonkeyBox.exe",
-    "sha256": "4e57d0bb3f875908c55c3547b0d7ab996e335d74daee72d695f5140857a59c19",
+    "sha256": "ade63f75cc90d314a7a08d71772b8a77fd2906506987760eecdb9c2335f1b659",
     "releaseNotes": [
       "Central para baixar, atualizar e abrir seus aplicativos sem precisar de login ou chave.",
       "Gerenciamento automático de versões e instalação em segundo plano."
@@ -18,8 +18,8 @@
       "packageType": "exe",
       "entryExe": "MonkeyX.exe",
       "downloadUrl": "https://github.com/TIOXMOGGER/monkey-box/releases/download/monkeyx-v2.5.0/MonkeyX.exe",
-      "sha256": "8cf8d6bde45a6dba233b7f2acf8a2306e4f57211fc06964cdea69c449c2f4acc",
-      "sizeMB": 5.14,
+      "sha256": "642ef61b2e6eebabd2e9a4e8643da372b49be762b5d32fd0aef92b2b7280e3a2",
+      "sizeMB": 6.56,
       "description": "Baixe vídeos, músicas e playlists do YouTube, TikTok, Instagram, Spotify, X e SoundCloud em MP4 ou MP3 com cortador de trechos integrado.",
       "highlights": [
         "YouTube, TikTok, Instagram & Spotify",
@@ -30,5 +30,5 @@
     }
   ],
   "signer": "TIOXSAN-MonkeyTools-Ed25519-v1",
-  "signature": "+w9Me777OeAZeLBaX/B02iWXLJuMYQ7fdO9Od7GV3ja9EvVnKg9diRN3Ingkt8XzueJ9dDw7De2ChxM5UvBYDQ=="
+  "signature": "osfyyahQsAco5qurdFgtdA/eezLSH8v+mKxLCzlcL/QklFsSHSMOtOKaWB5Y4eLvFANs7Cn8EWIch2wmYn8pAw=="
 }
