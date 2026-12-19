@@ -13,13 +13,13 @@
     {
       "id": "monkeyx",
       "name": "MonkeyX Downloader",
-      "version": "v2.5.0",
+      "version": "v2.6.0",
       "category": "Multimídia · Vídeo & Áudio",
       "packageType": "exe",
       "entryExe": "MonkeyX.exe",
-      "downloadUrl": "https://github.com/TIOXMOGGER/monkey-box/releases/download/monkeyx-v2.5.0/MonkeyX.exe",
-      "sha256": "642ef61b2e6eebabd2e9a4e8643da372b49be762b5d32fd0aef92b2b7280e3a2",
-      "sizeMB": 6.56,
+      "downloadUrl": "https://github.com/TIOXMOGGER/monkey-box/releases/download/monkeyx-v2.6.0/MonkeyX.exe",
+      "sha256": "fbf50f8c51908aa6a6879a25cb900262bc0fcc1cbe3113bd4d8f5e5fa404fc7b",
+      "sizeMB": 6.63,
       "description": "Baixe vídeos, músicas e playlists do YouTube, TikTok, Instagram, Spotify, X e SoundCloud em MP4 ou MP3 com cortador de trechos integrado.",
       "highlights": [
         "YouTube, TikTok, Instagram & Spotify",
@@ -30,5 +30,5 @@
     }
   ],
   "signer": "TIOXSAN-MonkeyTools-Ed25519-v1",
-  "signature": "osfyyahQsAco5qurdFgtdA/eezLSH8v+mKxLCzlcL/QklFsSHSMOtOKaWB5Y4eLvFANs7Cn8EWIch2wmYn8pAw=="
+  "signature": "WWs2p2aih2goOWmZ1ROQKhiyl+r84Urr7cQRr/I5HF3cUakb7BIEmQe5mx87C1OmyRIxhdfr+azFReuWRFq+AA=="
 }
